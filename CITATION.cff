@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research article and this archived software release."
+title: "Transient contractility attenuation followed by recovery reprograms epithelial cells into a protrusion-driven state that drives tissue fluidization — computational code"
+type: software
+authors:
+  - family-names: Sound
+    given-names: WP
+  - family-names: Liu
+    given-names: Shutong
+  - family-names: Ng
+    given-names: Nicole
+  - family-names: Nguyen
+    given-names: Thanh Phuong
+  - family-names: Mishra
+    given-names: Pawan Kumar
+  - family-names: De
+    given-names: Pratiman
+  - family-names: Gupta
+    given-names: Aditya Sanjay
+  - family-names: Miranda
+    given-names: Chantrice Melody Dizon
+  - family-names: Hirashima
+    given-names: Tsuyoshi
+    orcid: "https://orcid.org/0000-0001-7323-9627"
+version: "1.0.0"
+repository-code: "https://github.com/tsuyoshihirashima/CPM-epithelial-fluidization"
+abstract: "Corrected Cellular Potts model implementation and selected MATLAB analysis scripts for epithelial collective migration."
+keywords:
+  - cellular Potts model
+  - collective cell migration
+  - tissue fluidization
+  - MATLAB
+# IMPORTANT: The authors above follow the article author list, not independently verified software contributors.
+# The version and GitHub URL are proposed metadata for a FUTURE release; update before publishing.
+# DOI intentionally omitted until Zenodo actually issues one.
